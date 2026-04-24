@@ -102,7 +102,7 @@ Review questions:
 - Did the change add or update regression tests for the affected behavior?
 - Did the change accidentally replace meaningful tests with shallow mock assertions?
 
-### 7. Reviewability and revertability
+### 7. Reviewability and revertibility
 
 - Is the change small enough to understand and revert cleanly?
 - Would the diff be easier to review if split into test-first, implementation, and follow-up refactor commits?

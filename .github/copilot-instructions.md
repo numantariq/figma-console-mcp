@@ -22,12 +22,12 @@ Core capabilities include Figma REST API access, Desktop Bridge write operations
 | --- | --- | --- |
 | `.github/instructions/code-quality.instructions.md` | `src/**/*.ts` | Source-code quality rules: architecture fit, type safety, schema discipline, logging, security-sensitive coding, and maintainable implementation patterns. |
 | `.github/instructions/testing.instructions.md` | `tests/**/*.test.ts` | Test-specific guidance: behavioral testing strategy, file naming, test structure, pragmatic mocking, determinism, and validation habits. |
-| `.github/instructions/ways-of-working.instructions.md` | `**` | Repeatable workflow guidance: atomic revertable changes, conventional commits, documentation updates, testing order, verification steps, and definition of done. |
+| `.github/instructions/ways-of-working.instructions.md` | `**` | Repeatable workflow guidance: atomic revertible changes, conventional commits, documentation updates, testing order, verification steps, and definition of done. |
 | `.github/instructions/code-review.instructions.md` | `**` | Review guidance: what reviewers should prioritize, how to evaluate risk and regressions, and how to keep review feedback high-signal. |
 
 ## Architecture and change boundaries
 
-## Project architecture
+### Project architecture
 
 - **Entry points**
   - `src/local.ts` - local/NPX and contributor mode using stdio transport

@@ -11,7 +11,7 @@ applyTo: "**"
 - Do not mix unrelated cleanup into a functional change unless it is required to make the change safe.
 - Make each step easy to review, easy to verify, and easy to revert.
 
-## Atomic and revertable commits
+## Atomic and revertible commits
 
 - Structure work so each commit can be reverted independently without breaking the branch.
 - Before making a commit, check that it does not depend on unstated follow-up edits to remain correct.
